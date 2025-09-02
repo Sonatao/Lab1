@@ -1,0 +1,136 @@
+/* Simple reset courtesy of Josh Comeau - https://www.joshwcomeau.com/css/custom-css-reset/ */
+
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+    margin: 0;
+
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+body {
+    display: flex;
+    /* 4. Add accessible line-height */
+    line-height: 1.5;
+    /* 5. Improve text rendering */
+    -webkit-font-smoothing: antialiased;
+    font-family: Nunito sans-serif;
+    margin-right: 300px;
+    margin-left: 300px;
+
+}
+#intro {
+    background-color: #BADA55;
+}
+#ready {
+    background-color: #BADA55;
+}
+#footer {
+    background-color: #BADA55;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-family: Roboto sans-serif;
+    overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-family: Roboto sans-serif;
+    text-wrap: balance;
+}
+
+/*
+    10. Create a root stacking context
+  */
+#root,
+#__next {
+    isolation: isolate;
+}
+#Navigation {
+    display: flex;
+    background-color: black;
+    flex-direction: row-reverse;
+    flex-grow: inherit;
+    text-space: 10px ;
+    font-family: sans-serif;
+
+}
+#Navigation > a {
+    color: white;
+    margin-right: 10px;
+}
+
+#expect {
+    display: flex;
+    flex-direction: row;
+    /*
+    Border : thickness || type:line || color
+    Value = 1px Dashed Black
+    #Expect = Selector
+    Declaration is everything inside of the ( )
+
+    The thicknes is in px or em or whatever fits what you need and it decides how thick the line will be,
+    I used 1px since realistically it doesn't need to be huge, the type:line is for what
+    kind of structure the thickness is attached to, like dotted, dashed etc,
+    and color is just what color the actual line will be.*/
+    border: 1px dashed black;
+    border-radius: 10px;
+    /* Paddings: left right up down, and the padding builds inside of the section or whatever
+     is being targetted, while the margin would be outside the section, body, etc*/
+    padding: 2px 2px 2px 2px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+
+
+}
